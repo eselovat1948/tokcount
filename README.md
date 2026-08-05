@@ -38,6 +38,7 @@ Drop `--json` for a table with a total row at the bottom.
 
 - This is an estimate, not a tokenizer; real BPE vocabularies will disagree.
 - Binary files are counted as raw bytes. There is no detection yet.
+- A single line longer than 8 MiB stops the scan with an error instead of being counted.
 
 ## Tests
 
